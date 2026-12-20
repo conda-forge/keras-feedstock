@@ -5,6 +5,6 @@ github:
   branch_name: main
   tooling_branch_name: main
 bot:
-  inspection: update-grayskull
+  inspection: update
 conda_build:
   pkg_format: '2'
